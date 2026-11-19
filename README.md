@@ -1,144 +1,204 @@
-# 👋 Hi, I'm Balakrishna Malage
+# 👋 Hey, I'm Balakrishna Malage
 
-### 🎓 Engineering Student | 🤖 AI & GenAI Enthusiast
+### Engineering Student | Aspiring AI & GenAI Developer | Building Intelligent Solutions
 
-Welcome to my GitHub profile! I'm an engineering student studying **Information Science and Engineering**, passionate about **Artificial Intelligence, Generative AI, and building real-world projects**.
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Exploring+Artificial+Intelligence;Building+with+Generative+AI;Learning+LLMs+%7C+RAG+%7C+AI+Agents;Turning+Ideas+into+Real-World+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=700\&lines=Exploring+Artificial+Intelligence;Building+with+Generative+AI;Learning+LLMs+%7C+RAG+%7C+AI+Agents;Turning+Ideas+into+Real-World+Projects)" />
+\</p>
 
-I enjoy learning new technologies, solving problems, and turning ideas into practical applications.
+\<p align="center">
+&#x20; \<a href="[https://github.com/Balakrishna6669](https://github.com/Balakrishna6669)">
+&#x20;   \<img src="[https://komarev.com/ghpvc/?username=Balakrishna6669&style=for-the-badge&color=blueviolet](https://komarev.com/ghpvc/?username=Balakrishna6669\&style=for-the-badge\&color=blueviolet)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Balakrishna6669?tab=followers](https://github.com/Balakrishna6669?tab=followers)">
+&#x20;   \<img src="[https://img.shields.io/github/followers/Balakrishna6669?style=for-the-badge&color=blue](https://img.shields.io/github/followers/Balakrishna6669?style=for-the-badge\&color=blue)" />
+&#x20; \</a>
+\</p>
 
 ---
 
 ## 🚀 About Me
 
-* 🎓 Engineering Student
-* 🤖 Interested in **Artificial Intelligence & Generative AI**
-* 🧠 Currently learning **LLMs, RAG, LangChain & Agentic AI**
-* 💻 Working with **Python, Java, C, SQL & Web Technologies**
-* 🔧 Interested in **AI-powered applications and automation**
-* 🌱 Continuously improving my programming and development skills
-* 🎯 Goal: Become a **GenAI / AI Developer**
-* 📂 I use GitHub to document my learning and projects
+I'm an engineering student specializing in **Information Science and Engineering**, passionate about exploring how Artificial Intelligence can solve real-world problems.
+
+My primary interests are Generative AI, Large Language Models, intelligent automation, and AI-powered applications.
+
+- 🎓 Engineering Student – Information Science and Engineering
+- 🤖 Passionate about Artificial Intelligence & Generative AI
+- 🧠 Exploring LLMs, RAG, LangChain and Agentic AI
+- 💻 Programming with Python, Java, C and SQL
+- 🌐 Interested in full-stack development and AI integration
+- 🔬 Enjoy building practical projects and experimenting with new technologies
+- 🎯 Career Goal: Become an AI / GenAI Developer
+
+> **My approach:** Learn the technology, build something useful, understand the problem, and keep improving.
 
 ---
 
-## 🛠️ Tech Stack
+## 🧰 Technical Skills & Technologies
 
-### 💻 Programming
+### 💻 Programming Languages
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black">
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white">
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python,java,c,js](https://skillicons.dev/icons?i=python,java,c,js)" />
+\</p>
 
-### 🤖 AI & GenAI
+### 🤖 Artificial Intelligence & Generative AI
 
-<p>
-<img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge">
-<img src="https://img.shields.io/badge/LLMs-FF6F00?style=for-the-badge">
-<img src="https://img.shields.io/badge/Prompt_Engineering-00A67E?style=for-the-badge">
-<img src="https://img.shields.io/badge/RAG-7B61FF?style=for-the-badge">
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white">
-<img src="https://img.shields.io/badge/LangGraph-FF4B4B?style=for-the-badge">
-<img src="https://img.shields.io/badge/AI_Agents-0066FF?style=for-the-badge">
-</p>
+\<p>
+\<img src="[https://img.shields.io/badge/Artificial_Intelligence-7B2FF7?style=for-the-badge](https://img.shields.io/badge/Artificial_Intelligence-7B2FF7?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/LLMs-FF6F00?style=for-the-badge](https://img.shields.io/badge/LLMs-FF6F00?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/RAG-00A67E?style=for-the-badge](https://img.shields.io/badge/RAG-00A67E?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/Prompt_Engineering-1572B6?style=for-the-badge](https://img.shields.io/badge/Prompt_Engineering-1572B6?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/AI_Agents-FF4B4B?style=for-the-badge](https://img.shields.io/badge/AI_Agents-FF4B4B?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=langchain\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/LangGraph-333333?style=for-the-badge](https://img.shields.io/badge/LangGraph-333333?style=for-the-badge)" />
+\</p>
 
 ### 🌐 Web Development
 
-<p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,js,php,fastapi](https://skillicons.dev/icons?i=html,css,js,php,fastapi)" />
+\</p>
 
 ### 🗄️ Databases
 
-<p>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white">
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,postgresql](https://skillicons.dev/icons?i=mysql,mongodb,postgresql)" />
+\</p>
 
-### 🔧 Tools
+### 🛠️ Development Tools
 
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white">
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,jupyter,linux](https://skillicons.dev/icons?i=git,github,vscode,jupyter,linux)" />
+\</p>
 
 ---
 
+## 💡 Featured Projects
 
-**Technologies:**
+I enjoy transforming ideas into practical applications. Here are some projects from my development journey.
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
-<img src="https://img.shields.io/badge/LLM_APIs-8A2BE2?style=flat-square">
-<img src="https://img.shields.io/badge/Prompt_Engineering-00A67E?style=flat-square">
-</p>
+### 🛡️ SmartSOS – Intelligent Emergency Alert System
+
+A safety-focused application designed to help people communicate emergencies silently using hand gestures and location sharing.
+
+**Key Features:**
+
+- Hand-gesture-based emergency activation
+- GPS location sharing
+- Emergency contact notifications
+- Manual SOS functionality
+
+### 🤖 AI Chatbot – Local AI Assistant
+
+A Python-based conversational AI project using Ollama to interact with locally running language models.
+
+**Key Features:**
+
+- Interactive terminal-based conversations
+- Local LLM integration
+- Python-based implementation
+
+### 🧠 Prompt Debugger – AI Prompt Analysis
+
+An AI-focused project exploring prompt analysis and improvement for more effective LLM responses, with an agriculture-oriented use case.
+
+**Key Features:**
+
+- Prompt analysis
+- Prompt improvement
+- AI-powered comparison
+
+> Explore my repositories for source code, implementation details, and future projects.
+
+🔗 [**View All My Repositories**](https://github.com/Balakrishna6669?tab=repositories)
 
 ---
 
-## 📚 Currently Learning
+## 📚 My AI Learning Roadmap
+
+I'm continuously developing my skills in Artificial Intelligence and modern AI application development.
 
 ```text
-🐍 Python
-      ↓
-🤖 Machine Learning
-      ↓
-✨ Generative AI
-      ↓
-🧠 LLMs & Prompt Engineering
-      ↓
-📚 RAG
-      ↓
-🔗 LangChain
-      ↓
-🕸️ LangGraph
-      ↓
-🤖 AI Agents
-      ↓
-🌐 Multi-Agent Systems
+                    PYTHON
+                       |
+                       ▼
+              MACHINE LEARNING
+                       |
+                       ▼
+               DEEP LEARNING
+                       |
+                       ▼
+               GENERATIVE AI
+                       |
+                       ▼
+                LLMs & APIs
+                       |
+                       ▼
+             PROMPT ENGINEERING
+                       |
+                       ▼
+                    RAG
+                       |
+                       ▼
+                 LANGCHAIN
+                       |
+                       ▼
+                  LANGGRAPH
+                       |
+                       ▼
+                  AI AGENTS
+                       |
+                       ▼
+              MULTI-AGENT SYSTEMS
+                       |
+                       ▼
+            REAL-WORLD AI APPLICATIONS
 ```
 
 ---
 
-## 🎯 2026–2027 Goals
+## 🎯 My Goals: 2026 – 2027
 
-* [ ] Strengthen Python & Data Structures
-* [ ] Learn Machine Learning fundamentals
-* [ ] Build projects using LLM APIs
-* [ ] Learn RAG deeply
-* [ ] Build AI Agents
-* [ ] Learn LangChain & LangGraph
-* [ ] Build and deploy real-world GenAI projects
-* [ ] Contribute to open-source projects
-* [ ] Build a strong AI/GenAI portfolio
-
----
-
-## 🤝 Connect With Me
-
-<p>
-<a href="https://www.linkedin.com/in/balakrishna-malage-33a30a276">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-
-<a href="mailto:4mh24is006@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-
-<a href="https://github.com/Balakrishna6669">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-</a>
-</p>
+- [ ] Strengthen Python and Data Structures
+- [ ] Master Machine Learning fundamentals
+- [ ] Understand Deep Learning concepts
+- [ ] Build applications using LLM APIs
+- [ ] Develop advanced RAG applications
+- [ ] Learn LangChain and LangGraph
+- [ ] Build intelligent AI Agents
+- [ ] Explore Multi-Agent Systems
+- [ ] Deploy real-world AI applications
+- [ ] Contribute to open-source projects
 
 ---
 
-### 💡 "Learn. Build. Fail. Improve. Repeat."
+## 📊 GitHub Analytics
 
-⭐ Thanks for visiting my profile!
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Balakrishna6669&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Balakrishna6669\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Balakrishna6669&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Balakrishna6669\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img width="95%" src="[https://streak-stats.demolab.com?user=Balakrishna6669&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Balakrishna6669\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, AI enthusiasts, and people passionate about technology.
+
+\<p align="center">   \<a href="[https://github.com/Balakrishna6669](https://github.com/Balakrishna6669)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/balakrishna-malage-33a30a276](https://www.linkedin.com/in/balakrishna-malage-33a30a276)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto:4mh24is006\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+
+---
+
+## ⚡ A Little About My Mindset
+
+\<p align="center">
+&#x20; \<b>💡 Think Creatively\</b> &nbsp; • &nbsp;
+&#x20; \<b>💻 Build Consistently\</b> &nbsp; • &nbsp;
+&#x20; \<b>🧠 Learn Continuously\</b>
+\</p>
+
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Learn.+Build.+Innovate.;Code+Today.+Create+Tomorrow.;The+Future+is+AI-powered](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=20\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=600\&lines=Learn.+Build.+Innovate.;Code+Today.+Create+Tomorrow.;The+Future+is+AI-powered)." /> \</p>
+
+\<p align="center">   ⭐ Thanks for visiting my GitHub profile!    \<br/>   \<b>Let's learn, build, and innovate together. 🚀\</b> \</p>
