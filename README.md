@@ -2,9 +2,7 @@
 
 ### 🚀 Engineering Student | Aspiring AI & GenAI Developer
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Exploring+Artificial+Intelligence;Building+with+Generative+AI;Learning+LLMs+%7C+RAG+%7C+AI+Agents;Turning+Ideas+into+Real-World+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=700\&lines=Exploring+Artificial+Intelligence;Building+with+Generative+AI;Learning+LLMs+%7C+RAG+%7C+AI+Agents;Turning+Ideas+into+Real-World+Projects)" />
-\</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Exploring+Artificial+Intelligence;Building+with+Generative+AI;Learning+LLMs+%7C+RAG+%7C+AI+Agents;Turning+Ideas+into+Real-World+Projects)
 
 ---
 
@@ -25,34 +23,34 @@ I'm an **Information Science and Engineering student** passionate about Artifici
 
 **Programming Languages**
 
-
-
-\
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **AI & Generative AI**
 
-
-
-
-\
-
+![LLMs](https://img.shields.io/badge/LLMs-FF6F00?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-00A67E?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-333333?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-1572B6?style=for-the-badge)
 
 **Web Development**
 
-
-
-
-\
-
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 **Databases & Tools**
 
-
-
-
-\
-
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
@@ -83,28 +81,36 @@ An AI-powered project focused on analyzing and improving prompts with an agricul
 - Prompt improvement
 - AI-powered comparison
 
-🔗 [**Explore All My Projects**](https://github.com/Balakrishna6669?tab=repositories)
+🔗 **[Explore All My Projects](https://github.com/Balakrishna6669?tab=repositories)**
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Balakrishna6669&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Balakrishna6669\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Balakrishna6669&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Balakrishna6669\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Balakrishna6669&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Balakrishna6669&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Balakrishna6669\&theme=tokyonight\&hide_border=true)" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Balakrishna6669&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Balakrishna6669&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://github.com/Balakrishna6669](https://github.com/Balakrishna6669)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/balakrishna-malage-33a30a276](https://www.linkedin.com/in/balakrishna-malage-33a30a276)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto:4mh24is006\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Balakrishna6669)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/balakrishna-malage-33a30a276)
+
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:4mh24is006@gmail.com)
 
 ---
 
-\<p align="center">
-&#x20; \<b>Learn. Build. Experiment. Innovate. Repeat.\</b>
-&#x20; \<br/>\<br/>
-&#x20; ⭐ Thanks for visiting my GitHub profile!
-&#x20; \<br/>
-&#x20; \<b>Let's connect, collaborate and build something amazing! 🚀\</b>
-\</p>
+<p align="center">
+  <b>Learn. Build. Experiment. Innovate. Repeat.</b>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my GitHub profile!
+  <br/>
+  <b>Let's connect, collaborate and build something amazing! 🚀</b>
+</p>
