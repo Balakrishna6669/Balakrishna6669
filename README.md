@@ -88,13 +88,23 @@ An AI-powered project focused on analyzing and improving prompts with an agricul
 
 ## 📊 GitHub Statistics
 
+
+---
+
+## 📊 GitHub Activity
+
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Balakrishna6669&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Balakrishna6669&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=Balakrishna6669&theme=tokyonight&hide_border=true" width="70%" />
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Balakrishna6669&theme=tokyonight&hide_border=true" />
+  <img src="https://ghchart.rshah.org/409ba5/Balakrishna6669" width="95%" alt="GitHub Contribution Graph" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Balakrishna6669?tab=repositories">
+    <b>Explore My GitHub Repositories →</b>
+  </a>
 </p>
 
 ---
