@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Balakrishna Malage
 
-### 🚀 Engineering Student | Aspiring AI & GenAI Developer
+### 🚀 Engineering Student | Aspiring AI
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Exploring+Artificial+Intelligence;Building+with+Generative+AI;Learning+LLMs+%7C+RAG+%7C+AI+Agents;Turning+Ideas+into+Real-World+Projects)
 
@@ -85,32 +85,16 @@ An AI-powered project focused on analyzing and improving prompts with an agricul
 
 ---
 
+
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Balakrishna6669&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Balakrishna6669&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Balakrishna6669&theme=tokyonight&hide_border=true)
-
----
-
-## 🤝 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Balakrishna6669)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/balakrishna-malage-33a30a276)
-
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:4mh24is006@gmail.com)
-
----
-
 <p align="center">
-  <b>Learn. Build. Experiment. Innovate. Repeat.</b>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Balakrishna6669&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Balakrishna6669&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  ⭐ Thanks for visiting my GitHub profile!
-  <br/>
-  <b>Let's connect, collaborate and build something amazing! 🚀</b>
+  <img width="70%" src="https://streak-stats.demolab.com?user=Balakrishna6669&theme=tokyonight&hide_border=true" />
 </p>
+
+---
